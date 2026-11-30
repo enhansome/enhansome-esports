@@ -25,9 +25,9 @@ Unmaintained projects, now only relevant for educational purposes, are in the [A
 
 ### APIs & Web Services
 
-* [Discord.js](https://github.com/discordjs/discord.js) ⭐ 26,840 | 🐛 130 | 🌐 TypeScript | 📅 2026-11-26 - A Node.js library for interacting with the Discord API.
+* [Discord.js](https://github.com/discordjs/discord.js) ⭐ 26,839 | 🐛 131 | 🌐 TypeScript | 📅 2026-11-26 - A Node.js library for interacting with the Discord API.
 * [steam](https://github.com/ValvePython/steam/) ⭐ 1,286 | 🐛 65 | 🌐 Python | 📅 2026-06-23 - A Python library for interacting with various parts of Steam.
-* [SteamUser](https://github.com/DoctorMcKay/node-steam-user) ⭐ 1,127 | 🐛 66 | 🌐 JavaScript | 📅 2025-12-04 - A Node.js library for interacting with the Steam network via the Steam client protocol.
+* [SteamUser](https://github.com/DoctorMcKay/node-steam-user) ⭐ 1,128 | 🐛 66 | 🌐 JavaScript | 📅 2025-12-04 - A Node.js library for interacting with the Steam network via the Steam client protocol.
 * [Steam Community](https://github.com/DoctorMcKay/node-steamcommunity) ⭐ 578 | 🐛 49 | 🌐 JavaScript | 📅 2026-07-13 - A Node.js library for interacting with the Steam Community website.
 * [HLTV](https://github.com/gigobyte/HLTV) ⭐ 496 | 🐛 15 | 🌐 TypeScript | 📅 2025-03-03 - A Node.js library for interacting with the HLTV API.
 * [Steam TOTP](https://github.com/DoctorMcKay/node-steam-totp) ⭐ 257 | 🐛 0 | 🌐 JavaScript | 📅 2022-03-15 - A Node.js library for generating Steam-style 2FA codes.
@@ -50,7 +50,7 @@ Unmaintained projects, now only relevant for educational purposes, are in the [A
 * [awpy](https://github.com/pnxenopoulos/awpy) ⭐ 642 | 🐛 5 | 🌐 Rust | 📅 2026-11-22 - A Python library for parsing, analyzing, and visualizing CS:GO data.
 * [Cassiopeia](https://github.com/meraki-analytics/cassiopeia) ⭐ 581 | 🐛 17 | 🌐 Python | 📅 2026-02-05 - A Python framework for interacting with and analyzing data from the Riot Games League of Legends API.
 * [Rattletrap](https://github.com/tfausak/rattletrap) ⚠️ Archived - A Haskell library for parsing and generating Rocket League replays.
-* [Boxcars](https://github.com/nickbabcock/boxcars) ⭐ 155 | 🐛 7 | 🌐 Rust | 📅 2026-11-15 - A Rust library for parsing Rocket League replays.
+* [Boxcars](https://github.com/nickbabcock/boxcars) ⭐ 156 | 🐛 7 | 🌐 Rust | 📅 2026-11-15 - A Rust library for parsing Rocket League replays.
 
 ### Team management
 
@@ -79,7 +79,7 @@ Unmaintained projects, now only relevant for educational purposes, are in the [A
 
 > Applications and general-purpose tooling.
 
-* [Clips Kitty](https://github.com/ColinGPT9/clips-studio) ⭐ 753 | 🐛 111 | 🌐 Python | 📅 2026-11-29 - A Windows app that turns esports and gaming stream VODs from Twitch, Kick and YouTube into captioned vertical highlight clips.
+* [Clips Kitty](https://github.com/ColinGPT9/clips-studio) ⭐ 765 | 🐛 112 | 🌐 Python | 📅 2026-11-29 - A Windows app that turns esports and gaming stream VODs from Twitch, Kick and YouTube into captioned vertical highlight clips.
 * [Esport Team Logos](https://github.com/lootmarket/esport-team-logos) ⭐ 31 | 🐛 9 | 📅 2024-10-05 - A database of Esports teams logos.
 * [TeamTavern](https://github.com/bklaric/team-tavern) ⭐ 13 | 🐛 2 | 🌐 PureScript | 📅 2026-11-28 - A website for finding players, groups and communities to play with.
 
@@ -89,7 +89,7 @@ Unmaintained projects, now only relevant for educational purposes, are in the [A
 
 **Dota 2**
 
-* [Open Dota](https://github.com/odota/core) ⭐ 1,640 | 🐛 62 | 🌐 TypeScript | 📅 2026-11-28 - A website for Dota 2 esports stats.
+* [Open Dota](https://github.com/odota/core) ⭐ 1,640 | 🐛 62 | 🌐 TypeScript | 📅 2026-11-29 - A website for Dota 2 esports stats.
 
 **League of Legends**
 
@@ -107,4 +107,4 @@ Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._

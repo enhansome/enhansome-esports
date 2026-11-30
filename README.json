@@ -18,10 +18,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T21:39:32Z",
-                "open_issues": 130,
+                "open_issues": 131,
                 "owner": "discordjs",
                 "repo": "discord.js",
-                "stars": 26840,
+                "stars": 26839,
                 "topics": [
                   "bot",
                   "discord",
@@ -86,7 +86,7 @@
                 "open_issues": 66,
                 "owner": "DoctorMcKay",
                 "repo": "node-steam-user",
-                "stars": 1127,
+                "stars": 1128,
                 "topics": [
                   "javascript",
                   "node",
@@ -547,7 +547,7 @@
                 "open_issues": 7,
                 "owner": "nickbabcock",
                 "repo": "boxcars",
-                "stars": 155,
+                "stars": 156,
                 "topics": [
                   "rocket-league",
                   "rust",
@@ -779,10 +779,10 @@
             "language": "Python",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-29T01:53:28Z",
-            "open_issues": 111,
+            "open_issues": 112,
             "owner": "ColinGPT9",
             "repo": "clips-studio",
-            "stars": 753,
+            "stars": 765,
             "topics": [
               "clips",
               "content-automation",
@@ -900,7 +900,7 @@
             "id": 23482820,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T20:24:03Z",
+            "last_commit": "2026-11-29T22:09:08Z",
             "open_issues": 62,
             "owner": "odota",
             "repo": "core",
@@ -999,7 +999,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:16:54.644Z",
+    "last_updated": "2026-11-30T03:42:19.071Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of open-source projects related to esports.",
